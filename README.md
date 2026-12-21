@@ -1,2 +1,2 @@
-# the-simulator-for-organic-photovoltaics
+# index
 Simulator for organic photovoltaics
